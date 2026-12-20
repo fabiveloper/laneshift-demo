@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Mini-Rennbahn: everything a training produces (models, logs, images), wherever it lands
+ergebnisse/
+logs_*/
+lernkurve*.png
+tempo_*.png
+mini-rennbahn/*.zip
+mini-rennbahn/*.gif
